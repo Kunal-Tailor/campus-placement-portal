@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Drive_Not_Accepting_Applications</fullName>
+    <active>true</active>
+    <description>Blocks new applications for Closed or Completed placement drives.</description>
+    <errorConditionFormula>(ISNEW() || ISCHANGED(Placement_Drive__c)) &amp;&amp; (ISPICKVAL(Placement_Drive__r.Status__c, "Closed") || ISPICKVAL(Placement_Drive__r.Status__c, "Completed"))</errorConditionFormula>
+    <errorMessage>This drive is no longer accepting applications.</errorMessage>
+</ValidationRule>

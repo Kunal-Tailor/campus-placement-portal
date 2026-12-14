@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CGPA_Below_Minimum</fullName>
+    <active>true</active>
+    <description>Blocks applications when student CGPA is lower than the drive minimum CGPA.</description>
+    <errorConditionFormula>Student__r.CGPA__c &lt; Placement_Drive__r.Min_CGPA__c</errorConditionFormula>
+    <errorMessage>Student CGPA is below the drive's minimum requirement.</errorMessage>
+</ValidationRule>
