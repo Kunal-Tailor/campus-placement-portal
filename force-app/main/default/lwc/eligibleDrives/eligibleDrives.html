@@ -1,0 +1,35 @@
+<template>
+    <lightning-card title="Eligible Placement Drives" icon-name="standard:opportunity">
+        <div class="slds-p-horizontal_medium slds-p-bottom_medium slds-is-relative">
+            <template if:true={isLoading}>
+                <div class="spinner-container">
+                    <lightning-spinner alternative-text="Loading eligible drives" size="medium"></lightning-spinner>
+                </div>
+            </template>
+
+            <template if:true={errorMessage}>
+                <div class="slds-notify slds-notify_alert slds-alert_error slds-m-bottom_small" role="alert">
+                    <span class="slds-assistive-text">Error</span>
+                    <h2>{errorMessage}</h2>
+                </div>
+            </template>
+
+            <template if:true={hasDrives}>
+                <lightning-datatable
+                    key-field="driveId"
+                    data={drives}
+                    columns={columns}
+                    hide-checkbox-column
+                    onrowaction={handleRowAction}>
+                </lightning-datatable>
+            </template>
+
+            <template if:true={isEmpty}>
+                <div class="empty-state slds-align_absolute-center slds-p-vertical_large slds-text-color_weak">
+                    <lightning-icon icon-name="utility:info" size="small" class="slds-m-right_x-small"></lightning-icon>
+                    <span>No eligible drives right now</span>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

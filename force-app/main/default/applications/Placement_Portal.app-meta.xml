@@ -21,4 +21,13 @@
     <tabs>standard-report</tabs>
     <tabs>standard-Dashboard</tabs>
     <uiType>Lightning</uiType>
+    <actionOverrides>
+        <actionName>View</actionName>
+        <comment>Action override created by SFDX for Student Record Page</comment>
+        <content>Student_Record_Page</content>
+        <formFactor>Large</formFactor>
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        <type>Flexipage</type>
+        <pageOrSobjectType>Student__c</pageOrSobjectType>
+    </actionOverrides>
 </CustomApplication>

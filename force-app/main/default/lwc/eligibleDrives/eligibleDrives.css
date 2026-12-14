@@ -1,0 +1,9 @@
+.spinner-container {
+    min-height: 4rem;
+}
+
+.empty-state {
+    border: 1px dashed #d8dde6;
+    border-radius: 0.25rem;
+    background-color: #fafaf9;
+}
