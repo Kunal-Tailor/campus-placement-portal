@@ -1,58 +1,59 @@
-# Salesforce DX Project
+# Campus Placement & Internship Portal
 
-Salesforce DX is a development approach that brings source-driven development, team collaboration, and continuous integration to the Salesforce Platform. Instead of working directly in an org through a web browser, you work with metadata as source files in a local DX project, track changes in version control, and deploy through automated processes.
+A centralized Salesforce application built on Salesforce Developer Edition to replace manual Excel-based campus placement tracking with automated eligibility checks, duplicate prevention, offer generation, role-based security, and real-time analytics.
 
-This project template gets you started with the tools and structure you need to build Salesforce applications using source control, scratch orgs, and the Salesforce CLI.
+## Architecture Overview
 
-## Prerequisites
+- **Data Model (5 Custom Objects):** `Student__c`, `Company__c`, `Placement_Drive__c`, `Application__c`, `Offer__c`
+- **Validation Rules:** Enforces CGPA range (0–10), minimum drive CGPA, zero active backlogs, open drive status, and future offer joining dates.
+- **Apex (`with sharing`, bulkified):**
+  - `ApplicationTrigger` + `ApplicationTriggerHandler`: Prevents duplicate applications (including intra-batch), defaults `Applied_On__c`, and marks `Student__c.Placement_Status__c = 'Placed'` when an application is `Selected`.
+  - `PlacementEligibilityService`: `@AuraEnabled` service returning eligible `Open` drives for a student and handling one-click `applyToDrive`.
+- **Lightning Web Component (`c-eligible-drives`):** Embedded on `Student__c` Record Page (`Student_Record_Page`) using `@wire` + `refreshApex`, `lightning-datatable`, SLDS styling, loading spinner, empty state, and toast notifications.
+- **Automation (Record-Triggered Flow):** `Application_Selected_Create_Offer` automatically creates an `Offer__c` record (`Joining_Date__c = TODAY() + 60`) and sends a congratulatory email when `Application__c.Status__c` changes to `Selected`.
+- **Security:** Permission Sets `Placement_Admin`, `Placement_Officer`, and `Student_Viewer`.
+- **Analytics:** `Placement Reports` folder (4 summary reports) and `Placement Overview` dashboard.
 
-Before you start, make sure you have:
+## Setup & Deployment
 
-- **Salesforce CLI** - Download from [developer.salesforce.com/tools/salesforcecli](https://developer.salesforce.com/tools/salesforcecli). See [Install Salesforce CLI](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_install_cli.htm) for details.
-- **VS Code with Salesforce Extension Pack** - See [Installation Instructions](https://developer.salesforce.com/docs/platform/sfvscode-extensions/guide/install.html) for details. Includes the Agentforce Vibes extension.
-- **A development org** - Sign up for a free Developer Edition org [here](https://developer.salesforce.com/signup).
-- **Dev Hub enabled** (optional, required to create scratch orgs) - You can enable Dev Hub in your development org under Setup > Dev Hub.  See [Provide Developers Access to Salesforce DX Tools](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_setup_dx_tools.htm).
+1. **Authenticate to your Developer Edition org:**
+   ```bash
+   sf org login web --alias placementOrg --set-default
+   ```
+2. **Deploy metadata:**
+   ```bash
+   sf project deploy start --target-org placementOrg
+   ```
+3. **Run Apex unit tests (target >= 85% coverage):**
+   ```bash
+   sf apex run test --code-coverage --result-format human --wait 10 --target-org placementOrg
+   ```
+4. **Assign Permission Set:**
+   ```bash
+   sf org assign permset --name Placement_Admin --target-org placementOrg
+   ```
+5. **Import sample data:**
+   ```bash
+   sf data import tree --plan data/plan.json --target-org placementOrg
+   sf apex run --file scripts/apex/seed_select_offers.apex --target-org placementOrg
+   ```
+6. **Open the app:**
+   ```bash
+   sf org open --target-org placementOrg
+   ```
 
-## Project Structure
+## Screenshots
 
-Your DX project follows this structure:
+- *Placeholder: `docs/screenshots/01_placement_portal_app.png` — Placement Portal Lightning App*
+- *Placeholder: `docs/screenshots/02_eligible_drives_lwc.png` — Student Record Page with Eligible Drives LWC*
+- *Placeholder: `docs/screenshots/03_offer_flow.png` — Application Selected Create Offer Flow*
+- *Placeholder: `docs/screenshots/04_placement_dashboard.png` — Placement Overview Dashboard*
 
-- **`force-app/main/default/`** - Your metadata source files live in this default package directory. You can configure additional package directories in the `sfdx-project.json` file.
-- **`config/`** - Scratch org definitions and project settings
-- **`scripts/`** - Automation scripts for common tasks
-- **`sfdx-project.json`** - Project manifest that defines package directories, namespace, API version, and other project-level settings
+## Documentation
 
-See [Salesforce DX Project Configuration](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_ws_config.htm).
-
-## Get Started
-
-Ready to start developing? The [Get Started with Salesforce DX](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_get_started_dx.htm) guide walks you through your first project, from creating a scratch org to creating a simple Apex class or LWC to deploying your code to a sandbox.
-
-## Common Salesforce CLI Commands
-
-Here are common CLI commands that you'll use the most:
-
-- `sf org login web`: Authorize an org
-- `sf org open`: Open your org in a browser
-- `sf org create scratch`: Create a scratch org
-- `sf project deploy start`: Deploy metadata to your org
-- `sf project retrieve start`: Retrieve metadata from your org
-- `sf template generate <artifact>`: Scaffold new components, such as Apex classes and triggers, LWC components, Lightning apps, and more
-- `sf apex <command>`: Run Apex tests, run anonymous Apex blocks, and view logs
-- `sf data <command>`: Work with test data
-- `sf alias <command>`: Manage org aliases
-- `sf config <command>`: Configure CLI settings
-
-## Use Agentforce Vibes to Build Lightning Apps
-
-Transform your ideas into custom Lightning apps that extend CRM workflows directly in Lightning Experience. Through natural conversations with Agentforce Vibes, implement custom objects and fields, complex business logic, and dynamic UI components. See [Build a Lightning App Using Agentforce Vibes](https://developer.salesforce.com/docs/platform/einstein-for-devs/guide/lexapp-overview.html).
-
-## Additional Resources
-
-- [Agentforce Vibes Developer Guide](https://developer.salesforce.com/docs/platform/einstein-for-devs/guide/einstein-overview.html)
-- [Salesforce CLI Installation Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_intro.htm)
-- [Salesforce DX Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/)
-- [Salesforce CLI Command Reference](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/)
-- [Salesforce CLI Plugin Development Guide](https://developer.salesforce.com/docs/platform/salesforce-cli-plugin/guide/conceptual-overview.html)
-- [Salesforce VS Code Extensions Documentation](https://developer.salesforce.com/tools/vscode/)
-
+- [Project Report](docs/PROJECT_REPORT.md)
+- [Presentation Outline (10 Slides)](docs/PPT_OUTLINE.md)
+- [5-Minute Demo Script](docs/DEMO_SCRIPT.md)
+- [Viva Q&A (30 Questions)](docs/VIVA_QA.md)
+- [Manual UI Steps](docs/MANUAL_STEPS.md)
+- [Screenshot Checklist](docs/SCREENSHOT_CHECKLIST.md)
