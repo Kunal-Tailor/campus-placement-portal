@@ -109,10 +109,13 @@ erDiagram
   - `Offer__c.Joining_Date_Must_Be_Future`: Ensures `Joining_Date__c > TODAY()`.
 - **Bulkified Apex (`with sharing`):**
   - `ApplicationTrigger` + `ApplicationTriggerHandler`: Defaults `Applied_On__c` to `Date.today()`, blocks duplicate `(Student__c, Placement_Drive__c)` applications (both against database records and within the same 200-record DML batch), and updates `Student__c.Placement_Status__c` to `Placed` when `Status__c` becomes `Selected`.
+  - `OfferTrigger` + `OfferTriggerHandler`: Enforces a single `Accepted` offer per student across both database records and intra-batch DML.
   - `PlacementEligibilityService`: Exposes `@AuraEnabled(cacheable=true) getEligibleDrives(Id studentId)` and `@AuraEnabled applyToDrive(Id studentId, Id driveId)` with `AuraHandledException` error handling.
-- **Lightning Web Component (`eligibleDrives`):**
-  - Embedded on `Student_Record_Page` for `Placement_Portal`.
-  - Uses `@wire` + `refreshApex`, `lightning-datatable` with an **Apply** row button, SLDS styling, loading spinner, empty state (`"No eligible drives right now"`), and toast notifications.
+  - `PlacementAnalyticsController`: Exposes `getPlacementKPIs()`, `getDriveApplicants(Id driveId)`, and `updateApplicationStatus(Id applicationId, String newStatus)` for Home KPIs and Drive applicant management.
+- **Lightning Web Components (3 Components):**
+  - `eligibleDrives`: Embedded on `Student_Record_Page` for `Placement_Portal`. Uses `@wire` + `refreshApex`, `lightning-datatable` with an **Apply** row button, SLDS styling, loading spinner, empty state (`"No eligible drives right now"`), and toast notifications (plus Jest unit tests in `eligibleDrives.test.js`).
+  - `placementKpiSummary`: Embedded on `Placement_Portal_Home` showing live **Placement Rate %**, **Open Drives**, **Offers Issued**, and **Average & Highest Package (LPA)**.
+  - `driveApplicants`: Embedded on `Placement_Drive_Record_Page` showing drive applicants with one-click **Shortlist**, **Interview**, **Select (Issue Offer)**, and **Reject** row actions.
 - **Record-Triggered Flow (`Application_Selected_Create_Offer`):**
   - Triggers when `Application__c.Status__c` changes to `Selected`.
   - Creates an `Offer__c` record (`Package_LPA__c` from Company, `Joining_Date__c = TODAY() + 60`, `Offer_Status__c = Issued`).
@@ -129,12 +132,16 @@ Implemented modularly using Permission Sets:
 ## 10. Testing and Results
 
 ### Apex Unit Tests (`sf apex run test --code-coverage`)
-- **Test Run Outcome:** **Passed (5/5 tests, 100% pass rate)**
-- **Org Wide Code Coverage:** **91%**
+- **Test Run Outcome:** **Passed (8/8 tests, 100% pass rate)**
+- **Org Wide Code Coverage:** **90%**
   - `ApplicationTrigger`: **100%**
+  - `OfferTrigger`: **100%**
+  - `OfferTriggerHandler`: **95%**
   - `PlacementEligibilityService`: **92%**
   - `ApplicationTriggerHandler`: **89%**
-- **Scenarios Covered:** Positive insert & defaults, duplicate prevention (existing DB + intra-batch), 200-record bulk `Selected` status update, eligibility filtering (CGPA, backlogs, branch, open status, already-applied exclusion), and `AuraHandledException` handling.
+  - `PlacementAnalyticsController`: **84%**
+- **Scenarios Covered:** Positive insert & defaults, duplicate application prevention (DB + intra-batch), single accepted offer enforcement (DB + intra-batch), 200-record bulk `Selected` status update, eligibility filtering, Home KPI aggregation, Drive applicant status updates, and `AuraHandledException` handling.
+- **LWC Jest Tests:** Added `eligibleDrives.test.js` covering datatable rendering, empty state, and `applyToDrive` row action.
 
 ### End-to-End Sample Data & Smoke Test (`placementOrg`)
 - **Imported Sample Data:** `Company__c` (5), `Placement_Drive__c` (6), `Student__c` (15), `Application__c` (12), `Offer__c` (2 auto-created by Flow).
