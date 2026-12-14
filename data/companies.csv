@@ -1,0 +1,6 @@
+Name,Industry__c,Package_LPA__c,Min_CGPA__c,Allowed_Branches__c,Website__c
+TCS,IT Services,7,6.5,CSE;IT;ECE;EEE,https://www.tcs.com
+Infosys,IT Services,6.5,6.5,CSE;IT;ECE;EEE;MECH,https://www.infosys.com
+Google,Product,28,8.5,CSE;IT,https://careers.google.com
+Deloitte,Consulting,9.5,7,CSE;IT;ECE,https://www2.deloitte.com
+Larsen & Toubro,Core,8,7,MECH;CIVIL;EEE,https://www.larsentoubro.com

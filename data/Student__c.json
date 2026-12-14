@@ -1,0 +1,214 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Student__c",
+        "referenceId": "StuRef1"
+      },
+      "Name": "Aarav Sharma",
+      "Email__c": "aarav.sharma@college.edu",
+      "Branch__c": "CSE",
+      "CGPA__c": 9.1,
+      "Backlogs__c": 0,
+      "Skills__c": "Java, Apex, LWC, React",
+      "Resume_Link__c": "https://example.com/resumes/aarav",
+      "Placement_Status__c": "Not Placed"
+    },
+    {
+      "attributes": {
+        "type": "Student__c",
+        "referenceId": "StuRef2"
+      },
+      "Name": "Priya Patel",
+      "Email__c": "priya.patel@college.edu",
+      "Branch__c": "IT",
+      "CGPA__c": 8.8,
+      "Backlogs__c": 0,
+      "Skills__c": "Python, SQL, Salesforce",
+      "Resume_Link__c": "https://example.com/resumes/priya",
+      "Placement_Status__c": "Not Placed"
+    },
+    {
+      "attributes": {
+        "type": "Student__c",
+        "referenceId": "StuRef3"
+      },
+      "Name": "Rohan Verma",
+      "Email__c": "rohan.verma@college.edu",
+      "Branch__c": "CSE",
+      "CGPA__c": 8.6,
+      "Backlogs__c": 0,
+      "Skills__c": "C++, Data Structures, Node.js",
+      "Resume_Link__c": "https://example.com/resumes/rohan",
+      "Placement_Status__c": "Not Placed"
+    },
+    {
+      "attributes": {
+        "type": "Student__c",
+        "referenceId": "StuRef4"
+      },
+      "Name": "Sneha Reddy",
+      "Email__c": "sneha.reddy@college.edu",
+      "Branch__c": "ECE",
+      "CGPA__c": 8.2,
+      "Backlogs__c": 0,
+      "Skills__c": "Embedded C, VLSI, Python",
+      "Resume_Link__c": "https://example.com/resumes/sneha",
+      "Placement_Status__c": "Not Placed"
+    },
+    {
+      "attributes": {
+        "type": "Student__c",
+        "referenceId": "StuRef5"
+      },
+      "Name": "Vikram Singh",
+      "Email__c": "vikram.singh@college.edu",
+      "Branch__c": "MECH",
+      "CGPA__c": 7.9,
+      "Backlogs__c": 0,
+      "Skills__c": "AutoCAD, SolidWorks, ANSYS",
+      "Resume_Link__c": "https://example.com/resumes/vikram",
+      "Placement_Status__c": "Not Placed"
+    },
+    {
+      "attributes": {
+        "type": "Student__c",
+        "referenceId": "StuRef6"
+      },
+      "Name": "Ananya Iyer",
+      "Email__c": "ananya.iyer@college.edu",
+      "Branch__c": "CSE",
+      "CGPA__c": 7.5,
+      "Backlogs__c": 0,
+      "Skills__c": "Java, Spring Boot, MySQL",
+      "Resume_Link__c": "https://example.com/resumes/ananya",
+      "Placement_Status__c": "Not Placed"
+    },
+    {
+      "attributes": {
+        "type": "Student__c",
+        "referenceId": "StuRef7"
+      },
+      "Name": "Karthik Nair",
+      "Email__c": "karthik.nair@college.edu",
+      "Branch__c": "EEE",
+      "CGPA__c": 7.4,
+      "Backlogs__c": 0,
+      "Skills__c": "MATLAB, Power Systems, PLC",
+      "Resume_Link__c": "https://example.com/resumes/karthik",
+      "Placement_Status__c": "Not Placed"
+    },
+    {
+      "attributes": {
+        "type": "Student__c",
+        "referenceId": "StuRef8"
+      },
+      "Name": "Meera Joshi",
+      "Email__c": "meera.joshi@college.edu",
+      "Branch__c": "IT",
+      "CGPA__c": 8.1,
+      "Backlogs__c": 0,
+      "Skills__c": "JavaScript, LWC, HTML/CSS",
+      "Resume_Link__c": "https://example.com/resumes/meera",
+      "Placement_Status__c": "Not Placed"
+    },
+    {
+      "attributes": {
+        "type": "Student__c",
+        "referenceId": "StuRef9"
+      },
+      "Name": "Aditya Kulkarni",
+      "Email__c": "aditya.kulkarni@college.edu",
+      "Branch__c": "CIVIL",
+      "CGPA__c": 7.6,
+      "Backlogs__c": 0,
+      "Skills__c": "STAAD Pro, AutoCAD, Surveying",
+      "Resume_Link__c": "https://example.com/resumes/aditya",
+      "Placement_Status__c": "Not Placed"
+    },
+    {
+      "attributes": {
+        "type": "Student__c",
+        "referenceId": "StuRef10"
+      },
+      "Name": "Divya Menon",
+      "Email__c": "divya.menon@college.edu",
+      "Branch__c": "ECE",
+      "CGPA__c": 6.8,
+      "Backlogs__c": 0,
+      "Skills__c": "IoT, Arduino, C",
+      "Resume_Link__c": "https://example.com/resumes/divya",
+      "Placement_Status__c": "Not Placed"
+    },
+    {
+      "attributes": {
+        "type": "Student__c",
+        "referenceId": "StuRef11"
+      },
+      "Name": "Siddharth Rao",
+      "Email__c": "siddharth.rao@college.edu",
+      "Branch__c": "CSE",
+      "CGPA__c": 7.8,
+      "Backlogs__c": 2,
+      "Skills__c": "Java, HTML, CSS",
+      "Resume_Link__c": "https://example.com/resumes/siddharth",
+      "Placement_Status__c": "Not Placed"
+    },
+    {
+      "attributes": {
+        "type": "Student__c",
+        "referenceId": "StuRef12"
+      },
+      "Name": "Neha Gupta",
+      "Email__c": "neha.gupta@college.edu",
+      "Branch__c": "IT",
+      "CGPA__c": 6.1,
+      "Backlogs__c": 0,
+      "Skills__c": "PHP, MySQL",
+      "Resume_Link__c": "https://example.com/resumes/neha",
+      "Placement_Status__c": "Not Placed"
+    },
+    {
+      "attributes": {
+        "type": "Student__c",
+        "referenceId": "StuRef13"
+      },
+      "Name": "Arjun Deshmukh",
+      "Email__c": "arjun.deshmukh@college.edu",
+      "Branch__c": "MECH",
+      "CGPA__c": 6.2,
+      "Backlogs__c": 1,
+      "Skills__c": "CAD, Manufacturing",
+      "Resume_Link__c": "https://example.com/resumes/arjun",
+      "Placement_Status__c": "Not Placed"
+    },
+    {
+      "attributes": {
+        "type": "Student__c",
+        "referenceId": "StuRef14"
+      },
+      "Name": "Pooja Krishnan",
+      "Email__c": "pooja.krishnan@college.edu",
+      "Branch__c": "CSE",
+      "CGPA__c": 9.3,
+      "Backlogs__c": 0,
+      "Skills__c": "Go, Kubernetes, Distributed Systems",
+      "Resume_Link__c": "https://example.com/resumes/pooja",
+      "Placement_Status__c": "Not Placed"
+    },
+    {
+      "attributes": {
+        "type": "Student__c",
+        "referenceId": "StuRef15"
+      },
+      "Name": "Rahul Mishra",
+      "Email__c": "rahul.mishra@college.edu",
+      "Branch__c": "EEE",
+      "CGPA__c": 6.9,
+      "Backlogs__c": 0,
+      "Skills__c": "Control Systems, Python",
+      "Resume_Link__c": "https://example.com/resumes/rahul",
+      "Placement_Status__c": "Not Placed"
+    }
+  ]
+}

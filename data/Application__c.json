@@ -1,0 +1,124 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Application__c",
+        "referenceId": "AppRef1"
+      },
+      "Student__c": "@StuRef1",
+      "Placement_Drive__c": "@DriveRef3",
+      "Status__c": "Interview",
+      "Applied_On__c": "2026-12-10"
+    },
+    {
+      "attributes": {
+        "type": "Application__c",
+        "referenceId": "AppRef2"
+      },
+      "Student__c": "@StuRef2",
+      "Placement_Drive__c": "@DriveRef3",
+      "Status__c": "Shortlisted",
+      "Applied_On__c": "2026-12-10"
+    },
+    {
+      "attributes": {
+        "type": "Application__c",
+        "referenceId": "AppRef3"
+      },
+      "Student__c": "@StuRef3",
+      "Placement_Drive__c": "@DriveRef1",
+      "Status__c": "Interview",
+      "Applied_On__c": "2026-12-11"
+    },
+    {
+      "attributes": {
+        "type": "Application__c",
+        "referenceId": "AppRef4"
+      },
+      "Student__c": "@StuRef4",
+      "Placement_Drive__c": "@DriveRef1",
+      "Status__c": "Applied",
+      "Applied_On__c": "2026-12-11"
+    },
+    {
+      "attributes": {
+        "type": "Application__c",
+        "referenceId": "AppRef5"
+      },
+      "Student__c": "@StuRef5",
+      "Placement_Drive__c": "@DriveRef5",
+      "Status__c": "Shortlisted",
+      "Applied_On__c": "2026-12-11"
+    },
+    {
+      "attributes": {
+        "type": "Application__c",
+        "referenceId": "AppRef6"
+      },
+      "Student__c": "@StuRef6",
+      "Placement_Drive__c": "@DriveRef2",
+      "Status__c": "Applied",
+      "Applied_On__c": "2026-12-12"
+    },
+    {
+      "attributes": {
+        "type": "Application__c",
+        "referenceId": "AppRef7"
+      },
+      "Student__c": "@StuRef7",
+      "Placement_Drive__c": "@DriveRef5",
+      "Status__c": "Applied",
+      "Applied_On__c": "2026-12-12"
+    },
+    {
+      "attributes": {
+        "type": "Application__c",
+        "referenceId": "AppRef8"
+      },
+      "Student__c": "@StuRef8",
+      "Placement_Drive__c": "@DriveRef2",
+      "Status__c": "Shortlisted",
+      "Applied_On__c": "2026-12-12"
+    },
+    {
+      "attributes": {
+        "type": "Application__c",
+        "referenceId": "AppRef9"
+      },
+      "Student__c": "@StuRef9",
+      "Placement_Drive__c": "@DriveRef5",
+      "Status__c": "Rejected",
+      "Applied_On__c": "2026-12-12"
+    },
+    {
+      "attributes": {
+        "type": "Application__c",
+        "referenceId": "AppRef10"
+      },
+      "Student__c": "@StuRef10",
+      "Placement_Drive__c": "@DriveRef1",
+      "Status__c": "Rejected",
+      "Applied_On__c": "2026-12-13"
+    },
+    {
+      "attributes": {
+        "type": "Application__c",
+        "referenceId": "AppRef11"
+      },
+      "Student__c": "@StuRef14",
+      "Placement_Drive__c": "@DriveRef3",
+      "Status__c": "Applied",
+      "Applied_On__c": "2026-12-13"
+    },
+    {
+      "attributes": {
+        "type": "Application__c",
+        "referenceId": "AppRef12"
+      },
+      "Student__c": "@StuRef15",
+      "Placement_Drive__c": "@DriveRef2",
+      "Status__c": "Applied",
+      "Applied_On__c": "2026-12-13"
+    }
+  ]
+}

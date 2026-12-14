@@ -1,0 +1,64 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Company__c",
+        "referenceId": "CompRef1"
+      },
+      "Name": "TCS",
+      "Industry__c": "IT Services",
+      "Package_LPA__c": 7,
+      "Min_CGPA__c": 6.5,
+      "Allowed_Branches__c": "CSE;IT;ECE;EEE",
+      "Website__c": "https://www.tcs.com"
+    },
+    {
+      "attributes": {
+        "type": "Company__c",
+        "referenceId": "CompRef2"
+      },
+      "Name": "Infosys",
+      "Industry__c": "IT Services",
+      "Package_LPA__c": 6.5,
+      "Min_CGPA__c": 6.5,
+      "Allowed_Branches__c": "CSE;IT;ECE;EEE;MECH",
+      "Website__c": "https://www.infosys.com"
+    },
+    {
+      "attributes": {
+        "type": "Company__c",
+        "referenceId": "CompRef3"
+      },
+      "Name": "Google",
+      "Industry__c": "Product",
+      "Package_LPA__c": 28,
+      "Min_CGPA__c": 8.5,
+      "Allowed_Branches__c": "CSE;IT",
+      "Website__c": "https://careers.google.com"
+    },
+    {
+      "attributes": {
+        "type": "Company__c",
+        "referenceId": "CompRef4"
+      },
+      "Name": "Deloitte",
+      "Industry__c": "Consulting",
+      "Package_LPA__c": 9.5,
+      "Min_CGPA__c": 7,
+      "Allowed_Branches__c": "CSE;IT;ECE",
+      "Website__c": "https://www2.deloitte.com"
+    },
+    {
+      "attributes": {
+        "type": "Company__c",
+        "referenceId": "CompRef5"
+      },
+      "Name": "Larsen & Toubro",
+      "Industry__c": "Core",
+      "Package_LPA__c": 8,
+      "Min_CGPA__c": 7,
+      "Allowed_Branches__c": "MECH;CIVIL;EEE",
+      "Website__c": "https://www.larsentoubro.com"
+    }
+  ]
+}

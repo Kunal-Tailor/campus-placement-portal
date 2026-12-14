@@ -1,0 +1,7 @@
+Company__c,Drive_Date__c,Status__c,Min_CGPA__c
+@CompRef1,2026-12-20,Open,6.5
+@CompRef2,2026-12-22,Open,6.5
+@CompRef3,2026-12-28,Open,8.5
+@CompRef4,2027-01-10,Upcoming,7
+@CompRef5,2026-12-24,Open,7
+@CompRef1,2026-11-15,Closed,7

@@ -1,0 +1,16 @@
+Name,Email__c,Branch__c,CGPA__c,Backlogs__c,Skills__c,Resume_Link__c,Placement_Status__c
+Aarav Sharma,aarav.sharma@college.edu,CSE,9.1,0,"Java, Apex, LWC, React",https://example.com/resumes/aarav,Not Placed
+Priya Patel,priya.patel@college.edu,IT,8.8,0,"Python, SQL, Salesforce",https://example.com/resumes/priya,Not Placed
+Rohan Verma,rohan.verma@college.edu,CSE,8.6,0,"C++, Data Structures, Node.js",https://example.com/resumes/rohan,Not Placed
+Sneha Reddy,sneha.reddy@college.edu,ECE,8.2,0,"Embedded C, VLSI, Python",https://example.com/resumes/sneha,Not Placed
+Vikram Singh,vikram.singh@college.edu,MECH,7.9,0,"AutoCAD, SolidWorks, ANSYS",https://example.com/resumes/vikram,Not Placed
+Ananya Iyer,ananya.iyer@college.edu,CSE,7.5,0,"Java, Spring Boot, MySQL",https://example.com/resumes/ananya,Not Placed
+Karthik Nair,karthik.nair@college.edu,EEE,7.4,0,"MATLAB, Power Systems, PLC",https://example.com/resumes/karthik,Not Placed
+Meera Joshi,meera.joshi@college.edu,IT,8.1,0,"JavaScript, LWC, HTML/CSS",https://example.com/resumes/meera,Not Placed
+Aditya Kulkarni,aditya.kulkarni@college.edu,CIVIL,7.6,0,"STAAD Pro, AutoCAD, Surveying",https://example.com/resumes/aditya,Not Placed
+Divya Menon,divya.menon@college.edu,ECE,6.8,0,"IoT, Arduino, C",https://example.com/resumes/divya,Not Placed
+Siddharth Rao,siddharth.rao@college.edu,CSE,7.8,2,"Java, HTML, CSS",https://example.com/resumes/siddharth,Not Placed
+Neha Gupta,neha.gupta@college.edu,IT,6.1,0,"PHP, MySQL",https://example.com/resumes/neha,Not Placed
+Arjun Deshmukh,arjun.deshmukh@college.edu,MECH,6.2,1,"CAD, Manufacturing",https://example.com/resumes/arjun,Not Placed
+Pooja Krishnan,pooja.krishnan@college.edu,CSE,9.3,0,"Go, Kubernetes, Distributed Systems",https://example.com/resumes/pooja,Not Placed
+Rahul Mishra,rahul.mishra@college.edu,EEE,6.9,0,"Control Systems, Python",https://example.com/resumes/rahul,Not Placed

@@ -1,0 +1,13 @@
+Student__c,Placement_Drive__c,Status__c,Applied_On__c
+@StuRef1,@DriveRef3,Interview,2026-12-10
+@StuRef2,@DriveRef3,Shortlisted,2026-12-10
+@StuRef3,@DriveRef1,Interview,2026-12-11
+@StuRef4,@DriveRef1,Applied,2026-12-11
+@StuRef5,@DriveRef5,Shortlisted,2026-12-11
+@StuRef6,@DriveRef2,Applied,2026-12-12
+@StuRef7,@DriveRef5,Applied,2026-12-12
+@StuRef8,@DriveRef2,Shortlisted,2026-12-12
+@StuRef9,@DriveRef5,Rejected,2026-12-12
+@StuRef10,@DriveRef1,Rejected,2026-12-13
+@StuRef14,@DriveRef3,Applied,2026-12-13
+@StuRef15,@DriveRef2,Applied,2026-12-13
