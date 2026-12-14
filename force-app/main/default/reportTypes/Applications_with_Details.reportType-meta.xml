@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReportType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <baseObject>Application__c</baseObject>
+    <category>other</category>
+    <deployed>true</deployed>
+    <description>Custom report type for Applications</description>
+    <label>Applications with Details</label>
+    <sections>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Name</field>
+            <table>Application__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Status__c</field>
+            <table>Application__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Applied_On__c</field>
+            <table>Application__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Student__c</field>
+            <table>Application__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Placement_Drive__c</field>
+            <table>Application__c</table>
+        </columns>
+        <masterLabel>Applications</masterLabel>
+    </sections>
+</ReportType>

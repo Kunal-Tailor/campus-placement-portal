@@ -31,7 +31,6 @@
     </layoutSections>
     <relatedLists>
         <fields>NAME</fields>
-        <fields>Placement_Drive__c</fields>
         <fields>Status__c</fields>
         <fields>Applied_On__c</fields>
         <relatedList>Application__c.Student__c</relatedList>

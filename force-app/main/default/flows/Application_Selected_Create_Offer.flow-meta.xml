@@ -7,6 +7,9 @@
         <locationY>539</locationY>
         <actionName>emailSimple</actionName>
         <actionType>emailSimple</actionType>
+        <faultConnector>
+            <targetReference>Handle_Email_Fault</targetReference>
+        </faultConnector>
         <flowTransactionModel>CurrentTransaction</flowTransactionModel>
         <inputParameters>
             <name>emailAddresses</name>
@@ -29,6 +32,19 @@
         <nameSegment>emailSimple</nameSegment>
     </actionCalls>
     <apiVersion>62.0</apiVersion>
+    <assignments>
+        <name>Handle_Email_Fault</name>
+        <label>Handle Email Fault</label>
+        <locationX>314</locationX>
+        <locationY>647</locationY>
+        <assignmentItems>
+            <assignToReference>EmailFaultNote</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Email skipped due to org limit or deliverability settings.</stringValue>
+            </value>
+        </assignmentItems>
+    </assignments>
     <decisions>
         <name>Has_Student_Email</name>
         <label>Has Student Email</label>
@@ -144,4 +160,11 @@ Your official Offer record has been issued in the Campus Placement Portal. Pleas
 Best regards,
 Campus Placement Cell</text>
     </textTemplates>
+    <variables>
+        <name>EmailFaultNote</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
 </Flow>

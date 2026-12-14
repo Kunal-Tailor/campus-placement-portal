@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Report xmlns="http://soap.sforce.com/2006/04/metadata">
     <columns>
-        <field>CUST_NAME</field>
+        <field>Application__c$Name</field>
     </columns>
     <columns>
-        <field>Application__c.Student__c</field>
+        <field>Application__c$Student__c</field>
     </columns>
     <columns>
-        <field>Application__c.Placement_Drive__c</field>
+        <field>Application__c$Placement_Drive__c</field>
     </columns>
     <columns>
-        <field>Application__c.Applied_On__c</field>
+        <field>Application__c$Applied_On__c</field>
     </columns>
     <format>Summary</format>
     <groupingsDown>
         <dateGranularity>Day</dateGranularity>
-        <field>Application__c.Status__c</field>
+        <field>Application__c$Status__c</field>
         <sortOrder>Asc</sortOrder>
     </groupingsDown>
     <name>Applications by Status</name>
@@ -23,13 +23,13 @@
         <name>co</name>
         <value>1</value>
     </params>
-    <reportType>CustomEntity$Application__c</reportType>
+    <reportType>Applications_with_Details__c</reportType>
     <scope>organization</scope>
     <showDetails>true</showDetails>
     <showGrandTotal>true</showGrandTotal>
     <showSubTotals>true</showSubTotals>
     <timeFrameFilter>
-        <dateColumn>Application__c.Applied_On__c</dateColumn>
+        <dateColumn>Application__c$Applied_On__c</dateColumn>
         <interval>INTERVAL_CUSTOM</interval>
     </timeFrameFilter>
 </Report>

@@ -21,7 +21,6 @@
     </layoutSections>
     <relatedLists>
         <fields>NAME</fields>
-        <fields>Student__c</fields>
         <fields>Status__c</fields>
         <fields>Applied_On__c</fields>
         <relatedList>Application__c.Placement_Drive__c</relatedList>
