@@ -8,6 +8,10 @@
         <apexClass>PlacementEligibilityService</apexClass>
         <enabled>true</enabled>
     </classAccesses>
+    <classAccesses>
+        <apexClass>PlacementAnalyticsController</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
     <description>Full CRUD and Modify All access across all Campus Placement Portal objects.</description>
     <fieldPermissions>
         <editable>true</editable>

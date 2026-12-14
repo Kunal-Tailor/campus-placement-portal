@@ -1,0 +1,34 @@
+<template>
+    <lightning-card title="Drive Applicants &amp; Shortlisting" icon-name="standard:people">
+        <div class="slds-p-horizontal_medium slds-p-bottom_medium slds-is-relative">
+            <template if:true={isLoading}>
+                <div class="spinner-container">
+                    <lightning-spinner alternative-text="Loading applicants" size="medium"></lightning-spinner>
+                </div>
+            </template>
+
+            <template if:true={errorMessage}>
+                <div class="slds-notify slds-notify_alert slds-alert_error slds-m-bottom_small" role="alert">
+                    <h2>{errorMessage}</h2>
+                </div>
+            </template>
+
+            <template if:true={hasApplicants}>
+                <lightning-datatable
+                    key-field="applicationId"
+                    data={applicants}
+                    columns={columns}
+                    hide-checkbox-column
+                    onrowaction={handleRowAction}>
+                </lightning-datatable>
+            </template>
+
+            <template if:true={isEmpty}>
+                <div class="empty-state slds-align_absolute-center slds-p-vertical_large slds-text-color_weak">
+                    <lightning-icon icon-name="utility:info" size="small" class="slds-m-right_x-small"></lightning-icon>
+                    <span>No applicants for this drive yet</span>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>
