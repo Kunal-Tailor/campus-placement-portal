@@ -1,6 +1,7 @@
 # Campus Placement & Internship Portal — Project Report
 
 **Platform:** Salesforce Developer Edition (`placementOrg`)  
+**GitHub Repository:** https://github.com/Kunal-Tailor/campus-placement-portal  
 **Tech Stack:** Salesforce Apex, Lightning Web Components (LWC), Record-Triggered Flow, Validation Rules, Permission Sets, Reports & Dashboards, Salesforce CLI (`sf`)
 
 ---
