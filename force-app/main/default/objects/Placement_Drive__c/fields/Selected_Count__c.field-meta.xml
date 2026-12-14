@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Selected_Count__c</fullName>
+    <label>Selected Count</label>
+    <summaryFilterItems>
+        <field>Application__c.Status__c</field>
+        <operation>equals</operation>
+        <value>Selected</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Application__c.Placement_Drive__c</summaryForeignKey>
+    <summaryOperation>count</summaryOperation>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>
